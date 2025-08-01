@@ -48,3 +48,7 @@ i {
     font-size: 2rem;
     margin: 1rem;
 }
+
+.showing {
+    display: none
+}
