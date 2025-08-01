@@ -1,0 +1,50 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+
+}
+
+
+main {
+    width: 40%;
+    height: 40vh;
+    background-color: white;
+}
+
+div {
+
+    background-color: white;
+    display: flex;
+    margin-top: 4rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+p {
+    text-decoration: none;
+    background-color: black;
+    padding: 0.5rem 1rem;
+    color: white;
+    border-radius: 5px;
+}
+
+div a {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+}
+
+i {
+    font-size: 2rem;
+    margin: 1rem;
+}
