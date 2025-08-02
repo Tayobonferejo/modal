@@ -1,9 +1,12 @@
+const linkArchor = document.getElementById("linkTag");
 window.addEventListener("DOMContentLoaded", function(){
 
     const maindiv = document.getElementById("mainDiv");
 
-    maindiv.className = "showing"
-
-    
+    linkArchor.addEventListener("click", function(event){
+        event.preventDefault();
+        maindiv.className = "showing";
+        
+    })    
     
 })
